@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+*.swp
+.idea/
+.vscode/
+.claude/
+_site/
+
+# harvester/data/seed.json IS committed — it is the vendored spine discover.py
+# produces, so the enrich step (and CI) has a stable input. Only scratch is ignored.
+harvester/data/*.tmp

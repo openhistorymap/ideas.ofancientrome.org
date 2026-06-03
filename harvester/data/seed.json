@@ -1,0 +1,2632 @@
+[
+ {
+  "kind": "mind",
+  "qid": "Q1048",
+  "name": "Julius Caesar",
+  "sitelinks": 281,
+  "source": "sparql-minds",
+  "id": "julius-caesar",
+  "order": 1
+ },
+ {
+  "kind": "mind",
+  "qid": "Q1398",
+  "name": "Virgil",
+  "sitelinks": 244,
+  "source": "sparql-minds",
+  "id": "virgil",
+  "order": 2
+ },
+ {
+  "kind": "mind",
+  "qid": "Q8018",
+  "name": "Augustine of Hippo",
+  "sitelinks": 225,
+  "source": "sparql-minds",
+  "id": "augustine-of-hippo",
+  "order": 3
+ },
+ {
+  "kind": "mind",
+  "qid": "Q1541",
+  "name": "Cicero",
+  "sitelinks": 202,
+  "source": "sparql-minds",
+  "id": "cicero",
+  "order": 4
+ },
+ {
+  "kind": "mind",
+  "qid": "Q7198",
+  "name": "Ovid",
+  "sitelinks": 200,
+  "source": "sparql-minds",
+  "id": "ovid",
+  "order": 5
+ },
+ {
+  "kind": "mind",
+  "qid": "Q9200",
+  "name": "Paul the Apostle",
+  "sitelinks": 194,
+  "source": "sparql-minds",
+  "id": "paul-the-apostle",
+  "order": 6
+ },
+ {
+  "kind": "mind",
+  "qid": "Q1430",
+  "name": "Marcus Aurelius",
+  "sitelinks": 176,
+  "source": "sparql-minds",
+  "id": "marcus-aurelius",
+  "order": 7
+ },
+ {
+  "kind": "mind",
+  "qid": "Q6197",
+  "name": "Horace",
+  "sitelinks": 166,
+  "source": "sparql-minds",
+  "id": "horace",
+  "order": 8
+ },
+ {
+  "kind": "mind",
+  "qid": "Q41523",
+  "name": "Plutarch",
+  "sitelinks": 159,
+  "source": "sparql-minds",
+  "id": "plutarch",
+  "order": 9
+ },
+ {
+  "kind": "mind",
+  "qid": "Q2054",
+  "name": "Seneca",
+  "sitelinks": 157,
+  "source": "sparql-minds",
+  "id": "seneca",
+  "order": 10
+ },
+ {
+  "kind": "mind",
+  "qid": "Q2161",
+  "name": "Tacitus",
+  "sitelinks": 144,
+  "source": "sparql-minds",
+  "id": "tacitus",
+  "order": 11
+ },
+ {
+  "kind": "mind",
+  "qid": "Q34943",
+  "name": "Ptolemy",
+  "sitelinks": 138,
+  "source": "sparql-minds",
+  "id": "ptolemy",
+  "order": 12
+ },
+ {
+  "kind": "mind",
+  "qid": "Q1413",
+  "name": "Nero",
+  "sitelinks": 135,
+  "source": "sparql-minds",
+  "id": "nero",
+  "order": 13
+ },
+ {
+  "kind": "mind",
+  "qid": "Q8778",
+  "name": "Galen",
+  "sitelinks": 134,
+  "source": "sparql-minds",
+  "id": "galen",
+  "order": 14
+ },
+ {
+  "kind": "mind",
+  "qid": "Q2039",
+  "name": "Titus Livius",
+  "sitelinks": 130,
+  "source": "sparql-minds",
+  "id": "titus-livius",
+  "order": 15
+ },
+ {
+  "kind": "mind",
+  "qid": "Q82778",
+  "name": "Pliny the Elder",
+  "sitelinks": 126,
+  "source": "sparql-minds",
+  "id": "pliny-the-elder",
+  "order": 16
+ },
+ {
+  "kind": "mind",
+  "qid": "Q47154",
+  "name": "Lucretius",
+  "sitelinks": 122,
+  "source": "sparql-minds",
+  "id": "lucretius",
+  "order": 17
+ },
+ {
+  "kind": "mind",
+  "qid": "Q163079",
+  "name": "Catullus",
+  "sitelinks": 118,
+  "source": "sparql-minds",
+  "id": "catullus",
+  "order": 18
+ },
+ {
+  "kind": "mind",
+  "qid": "Q183144",
+  "name": "Epictetus",
+  "sitelinks": 117,
+  "source": "sparql-minds",
+  "id": "epictetus",
+  "order": 19
+ },
+ {
+  "kind": "mind",
+  "qid": "Q1427",
+  "name": "Hadrian",
+  "sitelinks": 111,
+  "source": "sparql-minds",
+  "id": "hadrian",
+  "order": 20
+ },
+ {
+  "kind": "mind",
+  "qid": "Q1411",
+  "name": "Claudius",
+  "sitelinks": 109,
+  "source": "sparql-minds",
+  "id": "claudius",
+  "order": 21
+ },
+ {
+  "kind": "mind",
+  "qid": "Q44248",
+  "name": "Jerome",
+  "sitelinks": 108,
+  "source": "sparql-minds",
+  "id": "jerome",
+  "order": 22
+ },
+ {
+  "kind": "mind",
+  "qid": "Q180081",
+  "name": "Cato the Elder",
+  "sitelinks": 107,
+  "source": "sparql-minds",
+  "id": "cato-the-elder",
+  "order": 23
+ },
+ {
+  "kind": "mind",
+  "qid": "Q47160",
+  "name": "Plautus",
+  "sitelinks": 104,
+  "source": "sparql-minds",
+  "id": "plautus",
+  "order": 24
+ },
+ {
+  "kind": "mind",
+  "qid": "Q170512",
+  "name": "Apuleius",
+  "sitelinks": 102,
+  "source": "sparql-minds",
+  "id": "apuleius",
+  "order": 25
+ },
+ {
+  "kind": "mind",
+  "qid": "Q134189",
+  "name": "Plotinus",
+  "sitelinks": 101,
+  "source": "sparql-minds",
+  "id": "plotinus",
+  "order": 26
+ },
+ {
+  "kind": "mind",
+  "qid": "Q193800",
+  "name": "Juvenal",
+  "sitelinks": 99,
+  "source": "sparql-minds",
+  "id": "juvenal",
+  "order": 27
+ },
+ {
+  "kind": "mind",
+  "qid": "Q168707",
+  "name": "Pliny the Younger",
+  "sitelinks": 99,
+  "source": "sparql-minds",
+  "id": "pliny-the-younger",
+  "order": 28
+ },
+ {
+  "kind": "mind",
+  "qid": "Q174929",
+  "name": "Tertullian",
+  "sitelinks": 99,
+  "source": "sparql-minds",
+  "id": "tertullian",
+  "order": 29
+ },
+ {
+  "kind": "mind",
+  "qid": "Q43689",
+  "name": "Ambrose",
+  "sitelinks": 97,
+  "source": "sparql-minds",
+  "id": "ambrose",
+  "order": 30
+ },
+ {
+  "kind": "mind",
+  "qid": "Q172048",
+  "name": "Terence",
+  "sitelinks": 96,
+  "source": "sparql-minds",
+  "id": "terence",
+  "order": 31
+ },
+ {
+  "kind": "mind",
+  "qid": "Q43954",
+  "name": "Leo I",
+  "sitelinks": 95,
+  "source": "sparql-minds",
+  "id": "leo-i",
+  "order": 32
+ },
+ {
+  "kind": "mind",
+  "qid": "Q33941",
+  "name": "Julian",
+  "sitelinks": 94,
+  "source": "sparql-minds",
+  "id": "julian",
+  "order": 33
+ },
+ {
+  "kind": "mind",
+  "qid": "Q134461",
+  "name": "Josephus",
+  "sitelinks": 94,
+  "source": "sparql-minds",
+  "id": "josephus",
+  "order": 34
+ },
+ {
+  "kind": "mind",
+  "qid": "Q44258",
+  "name": "Basil of Caesarea",
+  "sitelinks": 93,
+  "source": "sparql-minds",
+  "id": "basil-of-caesarea",
+  "order": 35
+ },
+ {
+  "kind": "mind",
+  "qid": "Q47163",
+  "name": "Vitruvius",
+  "sitelinks": 93,
+  "source": "sparql-minds",
+  "id": "vitruvius",
+  "order": 36
+ },
+ {
+  "kind": "mind",
+  "qid": "Q44011",
+  "name": "Gregory of Nazianzus",
+  "sitelinks": 88,
+  "source": "sparql-minds",
+  "id": "gregory-of-nazianzus",
+  "order": 37
+ },
+ {
+  "kind": "mind",
+  "qid": "Q2098",
+  "name": "Martial",
+  "sitelinks": 88,
+  "source": "sparql-minds",
+  "id": "martial",
+  "order": 38
+ },
+ {
+  "kind": "mind",
+  "qid": "Q44024",
+  "name": "Athanasius of Alexandria",
+  "sitelinks": 86,
+  "source": "sparql-minds",
+  "id": "athanasius-of-alexandria",
+  "order": 39
+ },
+ {
+  "kind": "mind",
+  "qid": "Q47180",
+  "name": "Petronius",
+  "sitelinks": 85,
+  "source": "sparql-minds",
+  "id": "petronius",
+  "order": 40
+ },
+ {
+  "kind": "mind",
+  "qid": "Q188646",
+  "name": "Lucan",
+  "sitelinks": 84,
+  "source": "sparql-minds",
+  "id": "lucan",
+  "order": 41
+ },
+ {
+  "kind": "mind",
+  "qid": "Q130997",
+  "name": "Damasus I",
+  "sitelinks": 84,
+  "source": "sparql-minds",
+  "id": "damasus-i",
+  "order": 42
+ },
+ {
+  "kind": "mind",
+  "qid": "Q7170",
+  "name": "Sallust",
+  "sitelinks": 83,
+  "source": "sparql-minds",
+  "id": "sallust",
+  "order": 43
+ },
+ {
+  "kind": "mind",
+  "qid": "Q103101",
+  "name": "Julius I",
+  "sitelinks": 83,
+  "source": "sparql-minds",
+  "id": "julius-i",
+  "order": 44
+ },
+ {
+  "kind": "mind",
+  "qid": "Q170472",
+  "name": "Origen",
+  "sitelinks": 83,
+  "source": "sparql-minds",
+  "id": "origen",
+  "order": 45
+ },
+ {
+  "kind": "mind",
+  "qid": "Q178217",
+  "name": "Diophantus of Alexandria",
+  "sitelinks": 80,
+  "source": "sparql-minds",
+  "id": "diophantus-of-alexandria",
+  "order": 46
+ },
+ {
+  "kind": "mind",
+  "qid": "Q193769",
+  "name": "Quintilian",
+  "sitelinks": 79,
+  "source": "sparql-minds",
+  "id": "quintilian",
+  "order": 47
+ },
+ {
+  "kind": "mind",
+  "qid": "Q142999",
+  "name": "Eusebius of Caesarea",
+  "sitelinks": 79,
+  "source": "sparql-minds",
+  "id": "eusebius-of-caesarea",
+  "order": 48
+ },
+ {
+  "kind": "mind",
+  "qid": "Q160922",
+  "name": "Celestine I",
+  "sitelinks": 79,
+  "source": "sparql-minds",
+  "id": "celestine-i",
+  "order": 49
+ },
+ {
+  "kind": "mind",
+  "qid": "Q170547",
+  "name": "Anthony the Great",
+  "sitelinks": 78,
+  "source": "sparql-minds",
+  "id": "anthony-the-great",
+  "order": 50
+ },
+ {
+  "kind": "mind",
+  "qid": "Q188883",
+  "name": "Clement of Alexandria",
+  "sitelinks": 76,
+  "source": "sparql-minds",
+  "id": "clement-of-alexandria",
+  "order": 51
+ },
+ {
+  "kind": "mind",
+  "qid": "Q172248",
+  "name": "Marcus Junius Brutus",
+  "sitelinks": 76,
+  "source": "sparql-minds",
+  "id": "marcus-junius-brutus",
+  "order": 52
+ },
+ {
+  "kind": "mind",
+  "qid": "Q185223",
+  "name": "Cassius Dio",
+  "sitelinks": 76,
+  "source": "sparql-minds",
+  "id": "cassius-dio",
+  "order": 53
+ },
+ {
+  "kind": "mind",
+  "qid": "Q172198",
+  "name": "Ammianus Marcellinus",
+  "sitelinks": 75,
+  "source": "sparql-minds",
+  "id": "ammianus-marcellinus",
+  "order": 54
+ },
+ {
+  "kind": "mind",
+  "qid": "Q189597",
+  "name": "Philo of Alexandria",
+  "sitelinks": 74,
+  "source": "sparql-minds",
+  "id": "philo-of-alexandria",
+  "order": 55
+ },
+ {
+  "kind": "mind",
+  "qid": "Q109598",
+  "name": "Tibullus",
+  "sitelinks": 74,
+  "source": "sparql-minds",
+  "id": "tibullus",
+  "order": 56
+ },
+ {
+  "kind": "mind",
+  "qid": "Q206119",
+  "name": "Marcus Terentius Varro",
+  "sitelinks": 73,
+  "source": "sparql-minds",
+  "id": "marcus-terentius-varro",
+  "order": 57
+ },
+ {
+  "kind": "mind",
+  "qid": "Q5959",
+  "name": "Quintus Curtius Rufus",
+  "sitelinks": 72,
+  "source": "sparql-minds",
+  "id": "quintus-curtius-rufus",
+  "order": 58
+ },
+ {
+  "kind": "mind",
+  "qid": "Q8827",
+  "name": "Propertius",
+  "sitelinks": 72,
+  "source": "sparql-minds",
+  "id": "propertius",
+  "order": 59
+ },
+ {
+  "kind": "mind",
+  "qid": "Q47130",
+  "name": "Ennius",
+  "sitelinks": 72,
+  "source": "sparql-minds",
+  "id": "ennius",
+  "order": 60
+ },
+ {
+  "kind": "mind",
+  "qid": "Q192151",
+  "name": "Saint Valentine",
+  "sitelinks": 70,
+  "source": "sparql-minds",
+  "id": "saint-valentine",
+  "order": 61
+ },
+ {
+  "kind": "mind",
+  "qid": "Q104475",
+  "name": "Gallienus",
+  "sitelinks": 69,
+  "source": "sparql-minds",
+  "id": "gallienus",
+  "order": 62
+ },
+ {
+  "kind": "mind",
+  "qid": "Q203445",
+  "name": "Porphyry",
+  "sitelinks": 68,
+  "source": "sparql-minds",
+  "id": "porphyry",
+  "order": 63
+ },
+ {
+  "kind": "mind",
+  "qid": "Q48174",
+  "name": "Marcus Vipsanius Agrippa",
+  "sitelinks": 68,
+  "source": "sparql-minds",
+  "id": "marcus-vipsanius-agrippa",
+  "order": 64
+ },
+ {
+  "kind": "mind",
+  "qid": "Q59138",
+  "name": "Diogenes Laërtius",
+  "sitelinks": 68,
+  "source": "sparql-minds",
+  "id": "diogenes-la-rtius",
+  "order": 65
+ },
+ {
+  "kind": "mind",
+  "qid": "Q185117",
+  "name": "Justin Martyr",
+  "sitelinks": 68,
+  "source": "sparql-minds",
+  "id": "justin-martyr",
+  "order": 66
+ },
+ {
+  "kind": "mind",
+  "qid": "Q363375",
+  "name": "Publilius Syrus",
+  "sitelinks": 67,
+  "source": "sparql-minds",
+  "id": "publilius-syrus",
+  "order": 67
+ },
+ {
+  "kind": "mind",
+  "qid": "Q190240",
+  "name": "Cyprian",
+  "sitelinks": 66,
+  "source": "sparql-minds",
+  "id": "cyprian",
+  "order": 68
+ },
+ {
+  "kind": "mind",
+  "qid": "Q31845",
+  "name": "Arrian",
+  "sitelinks": 64,
+  "source": "sparql-minds",
+  "id": "arrian",
+  "order": 69
+ },
+ {
+  "kind": "mind",
+  "qid": "Q190368",
+  "name": "Appian",
+  "sitelinks": 64,
+  "source": "sparql-minds",
+  "id": "appian",
+  "order": 70
+ },
+ {
+  "kind": "mind",
+  "qid": "Q52166",
+  "name": "Phaedrus",
+  "sitelinks": 64,
+  "source": "sparql-minds",
+  "id": "phaedrus",
+  "order": 71
+ },
+ {
+  "kind": "mind",
+  "qid": "Q44344",
+  "name": "Hilary of Poitiers",
+  "sitelinks": 62,
+  "source": "sparql-minds",
+  "id": "hilary-of-poitiers",
+  "order": 72
+ },
+ {
+  "kind": "mind",
+  "qid": "Q193506",
+  "name": "Cato the Younger",
+  "sitelinks": 62,
+  "source": "sparql-minds",
+  "id": "cato-the-younger",
+  "order": 73
+ },
+ {
+  "kind": "mind",
+  "qid": "Q243203",
+  "name": "Publius Papinius Statius",
+  "sitelinks": 62,
+  "source": "sparql-minds",
+  "id": "publius-papinius-statius",
+  "order": 74
+ },
+ {
+  "kind": "mind",
+  "qid": "Q234593",
+  "name": "Ausonius",
+  "sitelinks": 61,
+  "source": "sparql-minds",
+  "id": "ausonius",
+  "order": 75
+ },
+ {
+  "kind": "mind",
+  "qid": "Q191039",
+  "name": "Germanicus",
+  "sitelinks": 60,
+  "source": "sparql-minds",
+  "id": "germanicus",
+  "order": 76
+ },
+ {
+  "kind": "mind",
+  "qid": "Q193058",
+  "name": "Livius Andronicus",
+  "sitelinks": 60,
+  "source": "sparql-minds",
+  "id": "livius-andronicus",
+  "order": 77
+ },
+ {
+  "kind": "mind",
+  "qid": "Q207113",
+  "name": "Hippolytus",
+  "sitelinks": 60,
+  "source": "sparql-minds",
+  "id": "hippolytus",
+  "order": 78
+ },
+ {
+  "kind": "mind",
+  "qid": "Q109594",
+  "name": "Cornelius Nepos",
+  "sitelinks": 60,
+  "source": "sparql-minds",
+  "id": "cornelius-nepos",
+  "order": 79
+ },
+ {
+  "kind": "mind",
+  "qid": "Q236594",
+  "name": "Sextus Empiricus",
+  "sitelinks": 60,
+  "source": "sparql-minds",
+  "id": "sextus-empiricus",
+  "order": 80
+ },
+ {
+  "kind": "mind",
+  "qid": "Q310916",
+  "name": "Iamblichus",
+  "sitelinks": 58,
+  "source": "sparql-minds",
+  "id": "iamblichus",
+  "order": 81
+ },
+ {
+  "kind": "mind",
+  "qid": "Q205947",
+  "name": "Claudian",
+  "sitelinks": 57,
+  "source": "sparql-minds",
+  "id": "claudian",
+  "order": 82
+ },
+ {
+  "kind": "mind",
+  "qid": "Q209102",
+  "name": "Lactantius",
+  "sitelinks": 57,
+  "source": "sparql-minds",
+  "id": "lactantius",
+  "order": 83
+ },
+ {
+  "kind": "mind",
+  "qid": "Q273671",
+  "name": "Seneca the Elder",
+  "sitelinks": 57,
+  "source": "sparql-minds",
+  "id": "seneca-the-elder",
+  "order": 84
+ },
+ {
+  "kind": "mind",
+  "qid": "Q294923",
+  "name": "Athenaeus",
+  "sitelinks": 57,
+  "source": "sparql-minds",
+  "id": "athenaeus",
+  "order": 85
+ },
+ {
+  "kind": "mind",
+  "qid": "Q4298",
+  "name": "Vegetius",
+  "sitelinks": 55,
+  "source": "sparql-minds",
+  "id": "vegetius",
+  "order": 86
+ },
+ {
+  "kind": "mind",
+  "qid": "Q8833",
+  "name": "Gaius Maecenas",
+  "sitelinks": 55,
+  "source": "sparql-minds",
+  "id": "gaius-maecenas",
+  "order": 87
+ },
+ {
+  "kind": "mind",
+  "qid": "Q310076",
+  "name": "Ulpian",
+  "sitelinks": 54,
+  "source": "sparql-minds",
+  "id": "ulpian",
+  "order": 88
+ },
+ {
+  "kind": "mind",
+  "qid": "Q297776",
+  "name": "Pedanius Dioscorides",
+  "sitelinks": 53,
+  "source": "sparql-minds",
+  "id": "pedanius-dioscorides",
+  "order": 89
+ },
+ {
+  "kind": "mind",
+  "qid": "Q302936",
+  "name": "Sidonius Apollinaris",
+  "sitelinks": 53,
+  "source": "sparql-minds",
+  "id": "sidonius-apollinaris",
+  "order": 90
+ },
+ {
+  "kind": "mind",
+  "qid": "Q313922",
+  "name": "Epiphanius of Salamis",
+  "sitelinks": 52,
+  "source": "sparql-minds",
+  "id": "epiphanius-of-salamis",
+  "order": 91
+ },
+ {
+  "kind": "mind",
+  "qid": "Q316098",
+  "name": "Marcus Velleius Paterculus",
+  "sitelinks": 52,
+  "source": "sparql-minds",
+  "id": "marcus-velleius-paterculus",
+  "order": 92
+ },
+ {
+  "kind": "mind",
+  "qid": "Q332785",
+  "name": "Persius",
+  "sitelinks": 52,
+  "source": "sparql-minds",
+  "id": "persius",
+  "order": 93
+ },
+ {
+  "kind": "mind",
+  "qid": "Q294800",
+  "name": "Aulus Gellius",
+  "sitelinks": 52,
+  "source": "sparql-minds",
+  "id": "aulus-gellius",
+  "order": 94
+ },
+ {
+  "kind": "mind",
+  "qid": "Q311456",
+  "name": "Orosius",
+  "sitelinks": 52,
+  "source": "sparql-minds",
+  "id": "orosius",
+  "order": 95
+ },
+ {
+  "kind": "mind",
+  "qid": "Q210853",
+  "name": "Justin",
+  "sitelinks": 51,
+  "source": "sparql-minds",
+  "id": "justin",
+  "order": 96
+ },
+ {
+  "kind": "mind",
+  "qid": "Q272087",
+  "name": "Tatian",
+  "sitelinks": 51,
+  "source": "sparql-minds",
+  "id": "tatian",
+  "order": 97
+ },
+ {
+  "kind": "mind",
+  "qid": "Q314694",
+  "name": "Eutropius",
+  "sitelinks": 50,
+  "source": "sparql-minds",
+  "id": "eutropius",
+  "order": 98
+ },
+ {
+  "kind": "mind",
+  "qid": "Q318317",
+  "name": "Columella",
+  "sitelinks": 50,
+  "source": "sparql-minds",
+  "id": "columella",
+  "order": 99
+ },
+ {
+  "kind": "mind",
+  "qid": "Q275606",
+  "name": "Aurelius Victor",
+  "sitelinks": 50,
+  "source": "sparql-minds",
+  "id": "aurelius-victor",
+  "order": 100
+ },
+ {
+  "kind": "mind",
+  "qid": "Q312420",
+  "name": "Aulus Cornelius Celsus",
+  "sitelinks": 49,
+  "source": "sparql-minds",
+  "id": "aulus-cornelius-celsus",
+  "order": 101
+ },
+ {
+  "kind": "mind",
+  "qid": "Q379991",
+  "name": "Valerius Maximus",
+  "sitelinks": 49,
+  "source": "sparql-minds",
+  "id": "valerius-maximus",
+  "order": 102
+ },
+ {
+  "kind": "mind",
+  "qid": "Q313782",
+  "name": "Aelian",
+  "sitelinks": 48,
+  "source": "sparql-minds",
+  "id": "aelian",
+  "order": 103
+ },
+ {
+  "kind": "mind",
+  "qid": "Q162593",
+  "name": "Pelagius",
+  "sitelinks": 48,
+  "source": "sparql-minds",
+  "id": "pelagius",
+  "order": 104
+ },
+ {
+  "kind": "mind",
+  "qid": "Q297783",
+  "name": "Appius Claudius Caecus",
+  "sitelinks": 48,
+  "source": "sparql-minds",
+  "id": "appius-claudius-caecus",
+  "order": 105
+ },
+ {
+  "kind": "mind",
+  "qid": "Q189375",
+  "name": "Apollodorus of Damascus",
+  "sitelinks": 47,
+  "source": "sparql-minds",
+  "id": "apollodorus-of-damascus",
+  "order": 106
+ },
+ {
+  "kind": "mind",
+  "qid": "Q316123",
+  "name": "Silius Italicus",
+  "sitelinks": 47,
+  "source": "sparql-minds",
+  "id": "silius-italicus",
+  "order": 107
+ },
+ {
+  "kind": "mind",
+  "qid": "Q212667",
+  "name": "Gnaeus Naevius",
+  "sitelinks": 47,
+  "source": "sparql-minds",
+  "id": "gnaeus-naevius",
+  "order": 108
+ },
+ {
+  "kind": "mind",
+  "qid": "Q310173",
+  "name": "Ammonius Saccas",
+  "sitelinks": 47,
+  "source": "sparql-minds",
+  "id": "ammonius-saccas",
+  "order": 109
+ },
+ {
+  "kind": "mind",
+  "qid": "Q352684",
+  "name": "Marcus Manilius",
+  "sitelinks": 47,
+  "source": "sparql-minds",
+  "id": "marcus-manilius",
+  "order": 110
+ },
+ {
+  "kind": "mind",
+  "qid": "Q313439",
+  "name": "Gaius",
+  "sitelinks": 46,
+  "source": "sparql-minds",
+  "id": "gaius",
+  "order": 111
+ },
+ {
+  "kind": "mind",
+  "qid": "Q222890",
+  "name": "Novatian",
+  "sitelinks": 46,
+  "source": "sparql-minds",
+  "id": "novatian",
+  "order": 112
+ },
+ {
+  "kind": "mind",
+  "qid": "Q313934",
+  "name": "Macrobius",
+  "sitelinks": 45,
+  "source": "sparql-minds",
+  "id": "macrobius",
+  "order": 113
+ },
+ {
+  "kind": "mind",
+  "qid": "Q315670",
+  "name": "Juba II",
+  "sitelinks": 45,
+  "source": "sparql-minds",
+  "id": "juba-ii",
+  "order": 114
+ },
+ {
+  "kind": "mind",
+  "qid": "Q229246",
+  "name": "Julia Domna",
+  "sitelinks": 45,
+  "source": "sparql-minds",
+  "id": "julia-domna",
+  "order": 115
+ },
+ {
+  "kind": "mind",
+  "qid": "Q297515",
+  "name": "Pomponius Mela",
+  "sitelinks": 45,
+  "source": "sparql-minds",
+  "id": "pomponius-mela",
+  "order": 116
+ },
+ {
+  "kind": "mind",
+  "qid": "Q347250",
+  "name": "Prudentius",
+  "sitelinks": 45,
+  "source": "sparql-minds",
+  "id": "prudentius",
+  "order": 117
+ },
+ {
+  "kind": "mind",
+  "qid": "Q316090",
+  "name": "Gaius Valerius Flaccus",
+  "sitelinks": 44,
+  "source": "sparql-minds",
+  "id": "gaius-valerius-flaccus",
+  "order": 118
+ },
+ {
+  "kind": "mind",
+  "qid": "Q316119",
+  "name": "Gnaeus Pompeius Trogus",
+  "sitelinks": 44,
+  "source": "sparql-minds",
+  "id": "gnaeus-pompeius-trogus",
+  "order": 119
+ },
+ {
+  "kind": "mind",
+  "qid": "Q297377",
+  "name": "Frontinus",
+  "sitelinks": 44,
+  "source": "sparql-minds",
+  "id": "frontinus",
+  "order": 120
+ },
+ {
+  "kind": "mind",
+  "qid": "Q298376",
+  "name": "Gaius Julius Hyginus",
+  "sitelinks": 44,
+  "source": "sparql-minds",
+  "id": "gaius-julius-hyginus",
+  "order": 121
+ },
+ {
+  "kind": "mind",
+  "qid": "Q298698",
+  "name": "Pachomius the Great",
+  "sitelinks": 44,
+  "source": "sparql-minds",
+  "id": "pachomius-the-great",
+  "order": 122
+ },
+ {
+  "kind": "mind",
+  "qid": "Q313056",
+  "name": "Herodian",
+  "sitelinks": 43,
+  "source": "sparql-minds",
+  "id": "herodian",
+  "order": 123
+ },
+ {
+  "kind": "mind",
+  "qid": "Q263892",
+  "name": "Libanius",
+  "sitelinks": 43,
+  "source": "sparql-minds",
+  "id": "libanius",
+  "order": 124
+ },
+ {
+  "kind": "mind",
+  "qid": "Q334457",
+  "name": "Dio Chrysostom",
+  "sitelinks": 43,
+  "source": "sparql-minds",
+  "id": "dio-chrysostom",
+  "order": 125
+ },
+ {
+  "kind": "mind",
+  "qid": "Q315370",
+  "name": "Celsus",
+  "sitelinks": 42,
+  "source": "sparql-minds",
+  "id": "celsus",
+  "order": 126
+ },
+ {
+  "kind": "mind",
+  "qid": "Q315765",
+  "name": "Papinian",
+  "sitelinks": 42,
+  "source": "sparql-minds",
+  "id": "papinian",
+  "order": 127
+ },
+ {
+  "kind": "mind",
+  "qid": "Q317146",
+  "name": "Alexandros of Aphrodisias",
+  "sitelinks": 42,
+  "source": "sparql-minds",
+  "id": "alexandros-of-aphrodisias",
+  "order": 128
+ },
+ {
+  "kind": "mind",
+  "qid": "Q317055",
+  "name": "Marcus Cornelius Fronto",
+  "sitelinks": 41,
+  "source": "sparql-minds",
+  "id": "marcus-cornelius-fronto",
+  "order": 129
+ },
+ {
+  "kind": "mind",
+  "qid": "Q314467",
+  "name": "Aenesidemus",
+  "sitelinks": 40,
+  "source": "sparql-minds",
+  "id": "aenesidemus",
+  "order": 130
+ },
+ {
+  "kind": "mind",
+  "qid": "Q316483",
+  "name": "Lucius Annaeus Florus",
+  "sitelinks": 40,
+  "source": "sparql-minds",
+  "id": "lucius-annaeus-florus",
+  "order": 131
+ },
+ {
+  "kind": "mind",
+  "qid": "Q328736",
+  "name": "Pope Dionysius of Alexandria",
+  "sitelinks": 40,
+  "source": "sparql-minds",
+  "id": "pope-dionysius-of-alexandria",
+  "order": 132
+ },
+ {
+  "kind": "mind",
+  "qid": "Q342416",
+  "name": "Arnobius",
+  "sitelinks": 40,
+  "source": "sparql-minds",
+  "id": "arnobius",
+  "order": 133
+ },
+ {
+  "kind": "mind",
+  "qid": "Q360366",
+  "name": "Nicomachus",
+  "sitelinks": 40,
+  "source": "sparql-minds",
+  "id": "nicomachus",
+  "order": 134
+ },
+ {
+  "kind": "mind",
+  "qid": "Q437869",
+  "name": "Evagrius Ponticus",
+  "sitelinks": 40,
+  "source": "sparql-minds",
+  "id": "evagrius-ponticus",
+  "order": 135
+ },
+ {
+  "kind": "mind",
+  "qid": "Q311879",
+  "name": "Herodes Atticus",
+  "sitelinks": 39,
+  "source": "sparql-minds",
+  "id": "herodes-atticus",
+  "order": 136
+ },
+ {
+  "kind": "mind",
+  "qid": "Q381874",
+  "name": "Gaius Musonius Rufus",
+  "sitelinks": 39,
+  "source": "sparql-minds",
+  "id": "gaius-musonius-rufus",
+  "order": 137
+ },
+ {
+  "kind": "mind",
+  "qid": "Q317014",
+  "name": "Sextus Julius Africanus",
+  "sitelinks": 38,
+  "source": "sparql-minds",
+  "id": "sextus-julius-africanus",
+  "order": 138
+ },
+ {
+  "kind": "mind",
+  "qid": "Q319423",
+  "name": "Marcus Minucius Felix",
+  "sitelinks": 38,
+  "source": "sparql-minds",
+  "id": "marcus-minucius-felix",
+  "order": 139
+ },
+ {
+  "kind": "mind",
+  "qid": "Q336704",
+  "name": "Sulpicius Severus",
+  "sitelinks": 38,
+  "source": "sparql-minds",
+  "id": "sulpicius-severus",
+  "order": 140
+ },
+ {
+  "kind": "mind",
+  "qid": "Q298729",
+  "name": "Gaius Lucilius",
+  "sitelinks": 38,
+  "source": "sparql-minds",
+  "id": "gaius-lucilius",
+  "order": 141
+ },
+ {
+  "kind": "mind",
+  "qid": "Q311287",
+  "name": "Lucius Accius",
+  "sitelinks": 38,
+  "source": "sparql-minds",
+  "id": "lucius-accius",
+  "order": 142
+ },
+ {
+  "kind": "mind",
+  "qid": "Q359945",
+  "name": "Melito of Sardis",
+  "sitelinks": 38,
+  "source": "sparql-minds",
+  "id": "melito-of-sardis",
+  "order": 143
+ },
+ {
+  "kind": "mind",
+  "qid": "Q355350",
+  "name": "Servius",
+  "sitelinks": 37,
+  "source": "sparql-minds",
+  "id": "servius",
+  "order": 144
+ },
+ {
+  "kind": "mind",
+  "qid": "Q355720",
+  "name": "Quintus Aurelius Symmachus",
+  "sitelinks": 37,
+  "source": "sparql-minds",
+  "id": "quintus-aurelius-symmachus",
+  "order": 145
+ },
+ {
+  "kind": "mind",
+  "qid": "Q2274948",
+  "name": "Philostratus",
+  "sitelinks": 37,
+  "source": "sparql-minds",
+  "id": "philostratus",
+  "order": 146
+ },
+ {
+  "kind": "mind",
+  "qid": "Q343018",
+  "name": "Eunapius",
+  "sitelinks": 36,
+  "source": "sparql-minds",
+  "id": "eunapius",
+  "order": 147
+ },
+ {
+  "kind": "mind",
+  "qid": "Q314677",
+  "name": "Pacuvius",
+  "sitelinks": 35,
+  "source": "sparql-minds",
+  "id": "pacuvius",
+  "order": 148
+ },
+ {
+  "kind": "mind",
+  "qid": "Q356433",
+  "name": "Priscian",
+  "sitelinks": 35,
+  "source": "sparql-minds",
+  "id": "priscian",
+  "order": 149
+ },
+ {
+  "kind": "mind",
+  "qid": "Q365183",
+  "name": "Themistius",
+  "sitelinks": 35,
+  "source": "sparql-minds",
+  "id": "themistius",
+  "order": 150
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q42040",
+  "name": "Book of Revelation",
+  "sitelinks": 141,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "book-of-revelation",
+  "order": 1
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q60220",
+  "name": "Aeneid",
+  "sitelinks": 112,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "aeneid",
+  "order": 2
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q184742",
+  "name": "Metamorphoses",
+  "sitelinks": 76,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "metamorphoses",
+  "order": 3
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q162145",
+  "name": "Neoplatonism",
+  "sitelinks": 72,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "neoplatonism",
+  "order": 4
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q106199",
+  "name": "Commentarii de Bello Gallico",
+  "sitelinks": 62,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "commentarii-de-bello-gallico",
+  "order": 5
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q143912",
+  "name": "triumphal arch",
+  "sitelinks": 58,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "triumphal-arch",
+  "order": 6
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q442",
+  "name": "Natural History",
+  "sitelinks": 56,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "natural-history",
+  "order": 7
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1152283",
+  "name": "Meditations",
+  "sitelinks": 51,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "meditations",
+  "order": 8
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1044767",
+  "name": "The Golden Ass",
+  "sitelinks": 48,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "the-golden-ass",
+  "order": 9
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q674439",
+  "name": "Georgics",
+  "sitelinks": 47,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "georgics",
+  "order": 10
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1155892",
+  "name": "History of Rome",
+  "sitelinks": 46,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "history-of-rome",
+  "order": 11
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q274556",
+  "name": "arma de ponce",
+  "sitelinks": 45,
+  "source": "sparql+anchor",
+  "domain": "military",
+  "id": "arma-de-ponce",
+  "order": 12
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q372941",
+  "name": "Confessions",
+  "sitelinks": 44,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "confessions",
+  "order": 13
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q122398",
+  "name": "Pelagianism",
+  "sitelinks": 43,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "pelagianism",
+  "order": 14
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q581462",
+  "name": "minestrone",
+  "sitelinks": 42,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "minestrone",
+  "order": 15
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q861986",
+  "name": "De rerum natura",
+  "sitelinks": 41,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-rerum-natura",
+  "order": 16
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q308989",
+  "name": "pilum",
+  "sitelinks": 40,
+  "source": "sparql+anchor",
+  "domain": "military",
+  "id": "pilum",
+  "order": 17
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q265384",
+  "name": "Column of Marcus Aurelius",
+  "sitelinks": 39,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "column-of-marcus-aurelius",
+  "order": 18
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q428114",
+  "name": "Germania",
+  "sitelinks": 39,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "germania",
+  "order": 19
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q817383",
+  "name": "Bibliotheca",
+  "sitelinks": 39,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "bibliotheca",
+  "order": 20
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q246732",
+  "name": "Satyricon",
+  "sitelinks": 38,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "satyricon",
+  "order": 21
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q41898",
+  "name": "Sator Square",
+  "sitelinks": 37,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "sator-square",
+  "order": 22
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q546203",
+  "name": "Eclogues",
+  "sitelinks": 37,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "eclogues",
+  "order": 23
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q610076",
+  "name": "Roman concrete",
+  "sitelinks": 36,
+  "source": "sparql+anchor",
+  "domain": "engineering",
+  "id": "roman-concrete",
+  "order": 24
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q177166",
+  "name": "king cake",
+  "sitelinks": 35,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "king-cake",
+  "order": 25
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q704019",
+  "name": "Ars amatoria",
+  "sitelinks": 34,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "ars-amatoria",
+  "order": 26
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1197400",
+  "name": "crouton",
+  "sitelinks": 34,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "crouton",
+  "order": 27
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1229963",
+  "name": "The Twelve Caesars",
+  "sitelinks": 34,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "the-twelve-caesars",
+  "order": 28
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q343195",
+  "name": "Acta Diurna",
+  "sitelinks": 30,
+  "source": "sparql+anchor",
+  "domain": "daily",
+  "id": "acta-diurna",
+  "order": 29
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q370414",
+  "name": "De Natura Deorum",
+  "sitelinks": 30,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-natura-deorum",
+  "order": 30
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1131747",
+  "name": "O tempora o mores!",
+  "sitelinks": 29,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "o-tempora-o-mores",
+  "order": 31
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1180721",
+  "name": "De Officiis",
+  "sitelinks": 28,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-officiis",
+  "order": 32
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1236235",
+  "name": "Fasti",
+  "sitelinks": 27,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "fasti",
+  "order": 33
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q720535",
+  "name": "Epistulae morales ad Lucilium",
+  "sitelinks": 26,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "epistulae-morales-ad-lucilium",
+  "order": 34
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1233156",
+  "name": "Tusculanae Disputationes",
+  "sitelinks": 25,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "tusculanae-disputationes",
+  "order": 35
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1236672",
+  "name": "Heroides",
+  "sitelinks": 25,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "heroides",
+  "order": 36
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q474088",
+  "name": "Amores",
+  "sitelinks": 24,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "amores",
+  "order": 37
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1076351",
+  "name": "hasta",
+  "sitelinks": 24,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "hasta",
+  "order": 38
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q12566",
+  "name": "Roman dodecahedron",
+  "sitelinks": 22,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "roman-dodecahedron",
+  "order": 39
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q783244",
+  "name": "A True Story",
+  "sitelinks": 22,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "a-true-story",
+  "order": 40
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q2708117",
+  "name": "Thebaid",
+  "sitelinks": 22,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "thebaid",
+  "order": 41
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3704131",
+  "name": "De materia medica",
+  "sitelinks": 21,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-materia-medica",
+  "order": 42
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q287323",
+  "name": "Tristia",
+  "sitelinks": 20,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "tristia",
+  "order": 43
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1180701",
+  "name": "De legibus",
+  "sitelinks": 20,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-legibus",
+  "order": 44
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1191044",
+  "name": "The Beast",
+  "sitelinks": 20,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "the-beast",
+  "order": 45
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q943884",
+  "name": "Odes",
+  "sitelinks": 19,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "odes",
+  "order": 46
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1180596",
+  "name": "De Brevitate Vitae",
+  "sitelinks": 19,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-brevitate-vitae",
+  "order": 47
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q766999",
+  "name": "moretum",
+  "sitelinks": 17,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "moretum",
+  "order": 48
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1180753",
+  "name": "De Vita Beata",
+  "sitelinks": 17,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-vita-beata",
+  "order": 49
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1244416",
+  "name": "Deipnosophistae",
+  "sitelinks": 17,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "deipnosophistae",
+  "order": 50
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1398760",
+  "name": "Boxer at Rest",
+  "sitelinks": 17,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "boxer-at-rest",
+  "order": 51
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3730671",
+  "name": "Epistulae ex Ponto",
+  "sitelinks": 17,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "epistulae-ex-ponto",
+  "order": 52
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3730710",
+  "name": "Epodes",
+  "sitelinks": 15,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "epodes",
+  "order": 53
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q25302864",
+  "name": "Astronomica",
+  "sitelinks": 15,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "astronomica",
+  "order": 54
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q448190",
+  "name": "cage cup",
+  "sitelinks": 14,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "cage-cup",
+  "order": 55
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1226154",
+  "name": "Satires",
+  "sitelinks": 14,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "satires",
+  "order": 56
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1246446",
+  "name": "Carmen saeculare",
+  "sitelinks": 14,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "carmen-saeculare",
+  "order": 57
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q2657860",
+  "name": "Aethiopica",
+  "sitelinks": 14,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "aethiopica",
+  "order": 58
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q777435",
+  "name": "Phaedra",
+  "sitelinks": 13,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "phaedra",
+  "order": 59
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1135087",
+  "name": "plumbata",
+  "sitelinks": 13,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "plumbata",
+  "order": 60
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q2053682",
+  "name": "parma",
+  "sitelinks": 13,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "parma",
+  "order": 61
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3999195",
+  "name": "Troades",
+  "sitelinks": 13,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "troades",
+  "order": 62
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q15427808",
+  "name": "Phoenissae",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "phoenissae",
+  "order": 63
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q972143",
+  "name": "Oedipus",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "oedipus",
+  "order": 64
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1180722",
+  "name": "De otio",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-otio",
+  "order": 65
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1225163",
+  "name": "Leucippe and Clitophon",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "leucippe-and-clitophon",
+  "order": 66
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1226213",
+  "name": "Epistulae",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "epistulae",
+  "order": 67
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3332727",
+  "name": "Medea",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "medea",
+  "order": 68
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3785162",
+  "name": "Hercules Furens",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "hercules-furens",
+  "order": 69
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3791552",
+  "name": "Ibis",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "ibis",
+  "order": 70
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q6378083",
+  "name": "Naturales quaestiones",
+  "sitelinks": 12,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "naturales-quaestiones",
+  "order": 71
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1180731",
+  "name": "De re rustica",
+  "sitelinks": 11,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-re-rustica",
+  "order": 72
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3990982",
+  "name": "Thyestes",
+  "sitelinks": 11,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "thyestes",
+  "order": 73
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q5244244",
+  "name": "De Beneficiis",
+  "sitelinks": 11,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-beneficiis",
+  "order": 74
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q15059087",
+  "name": "Agamemnon",
+  "sitelinks": 11,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "agamemnon",
+  "order": 75
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q83390",
+  "name": "acclamatio",
+  "sitelinks": 10,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "acclamatio",
+  "order": 76
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3704115",
+  "name": "De ira",
+  "sitelinks": 10,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-ira",
+  "order": 77
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3785160",
+  "name": "Hercules Oetaeus",
+  "sitelinks": 10,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "hercules-oetaeus",
+  "order": 78
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q5244316",
+  "name": "De Clementia",
+  "sitelinks": 10,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-clementia",
+  "order": 79
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q2264770",
+  "name": "De Providentia",
+  "sitelinks": 9,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-providentia",
+  "order": 80
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q2267393",
+  "name": "mola salsa",
+  "sitelinks": 9,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "mola-salsa",
+  "order": 81
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3704175",
+  "name": "De tranquillitate animi",
+  "sitelinks": 9,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-tranquillitate-animi",
+  "order": 82
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q135426533",
+  "name": "Floral Games",
+  "sitelinks": 9,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "floral-games",
+  "order": 83
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q16548949",
+  "name": "De constantia sapientis",
+  "sitelinks": 8,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "de-constantia-sapientis",
+  "order": 84
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q658992",
+  "name": "Green Caesar",
+  "sitelinks": 8,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "green-caesar",
+  "order": 85
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1272518",
+  "name": "Octavius",
+  "sitelinks": 8,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "octavius",
+  "order": 86
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q2099521",
+  "name": "Epistulae by Pliny the Younger",
+  "sitelinks": 8,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "epistulae-by-pliny-the-younger",
+  "order": 87
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q15665674",
+  "name": "sauce poivrade",
+  "sitelinks": 7,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "sauce-poivrade",
+  "order": 88
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q25223685",
+  "name": "Puls",
+  "sitelinks": 7,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "puls",
+  "order": 89
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q737992",
+  "name": "Frome Hoard",
+  "sitelinks": 7,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "frome-hoard",
+  "order": 90
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q782846",
+  "name": "Collectio Avellana",
+  "sitelinks": 7,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "collectio-avellana",
+  "order": 91
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1053646",
+  "name": "Cento Vergilianus de laudibus Christi",
+  "sitelinks": 7,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "cento-vergilianus-de-laudibus-christi",
+  "order": 92
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3617890",
+  "name": "Annales",
+  "sitelinks": 7,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "annales",
+  "order": 93
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q3639054",
+  "name": "Beast from the Sea",
+  "sitelinks": 7,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "beast-from-the-sea",
+  "order": 94
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q12097159",
+  "name": "Hortensia gens",
+  "sitelinks": 7,
+  "source": "sparql-origin",
+  "domain": null,
+  "id": "hortensia-gens",
+  "order": 95
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q13218676",
+  "name": "Roman aqueduct",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "roman-aqueduct",
+  "order": 96
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q194029",
+  "name": "Roman roads",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "roman-roads",
+  "order": 97
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1223230",
+  "name": "Roman bridge",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "roman-bridge",
+  "order": 98
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q731794",
+  "name": "Hypocaust",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "hypocaust",
+  "order": 99
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q746102",
+  "name": "Cloaca Maxima",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "cloaca-maxima",
+  "order": 100
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q2767147",
+  "name": "Segmental arch",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "segmental-arch",
+  "order": 101
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q643950",
+  "name": "Groma (surveying)",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "groma-surveying",
+  "order": 102
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1316736",
+  "name": "Treadwheel crane",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "treadwheel-crane",
+  "order": 103
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q827617",
+  "name": "Insula (building)",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "insula-building",
+  "order": 104
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q6581615",
+  "name": "Thermae",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "thermae",
+  "order": 105
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q7362268",
+  "name": "Roman amphitheatre",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "roman-amphitheatre",
+  "order": 106
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q12185286",
+  "name": "Glassblowing",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "glassblowing",
+  "order": 107
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q99309",
+  "name": "Pantheon, Rome",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "engineering",
+  "id": "pantheon-rome",
+  "order": 108
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q203686",
+  "name": "Twelve Tables",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "law",
+  "id": "twelve-tables",
+  "order": 109
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q187719",
+  "name": "Corpus Juris Civilis",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "law",
+  "id": "corpus-juris-civilis",
+  "order": 110
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q162314",
+  "name": "Roman law",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "law",
+  "id": "roman-law",
+  "order": 111
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q213810",
+  "name": "Roman citizenship",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "law",
+  "id": "roman-citizenship",
+  "order": 112
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q189851",
+  "name": "Roman censor",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "law",
+  "id": "roman-censor",
+  "order": 113
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q130614",
+  "name": "Roman Senate",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "law",
+  "id": "roman-senate",
+  "order": 114
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q27518",
+  "name": "Cursus honorum",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "law",
+  "id": "cursus-honorum",
+  "order": 115
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q213924",
+  "name": "Codex",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "daily",
+  "id": "codex",
+  "order": 116
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q200966",
+  "name": "Roman calendar",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "daily",
+  "id": "roman-calendar",
+  "order": 117
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q11184",
+  "name": "Julian calendar",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "daily",
+  "id": "julian-calendar",
+  "order": 118
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q38918",
+  "name": "Roman numerals",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "daily",
+  "id": "roman-numerals",
+  "order": 119
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1144977",
+  "name": "Cursus publicus",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "daily",
+  "id": "cursus-publicus",
+  "order": 120
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q41670",
+  "name": "Latin alphabet",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "daily",
+  "id": "latin-alphabet",
+  "order": 121
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q2247627",
+  "name": "Medicine in ancient Rome",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "science",
+  "id": "medicine-in-ancient-rome",
+  "order": 122
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q829821",
+  "name": "Lorica segmentata",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "military",
+  "id": "lorica-segmentata",
+  "order": 123
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q530023",
+  "name": "Testudo formation",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "military",
+  "id": "testudo-formation",
+  "order": 124
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q219433",
+  "name": "Ballista",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "military",
+  "id": "ballista",
+  "order": 125
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q19779",
+  "name": "Onager (weapon)",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "military",
+  "id": "onager-weapon",
+  "order": 126
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q19782",
+  "name": "Scorpio (weapon)",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "military",
+  "id": "scorpio-weapon",
+  "order": 127
+ },
+ {
+  "kind": "innovation",
+  "qid": "Q1650194",
+  "name": "Roman military engineering",
+  "sitelinks": 0,
+  "source": "anchor",
+  "domain": "military",
+  "id": "roman-military-engineering",
+  "order": 128
+ }
+]

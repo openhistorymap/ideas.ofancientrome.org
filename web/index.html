@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ideas of Ancient Rome — the inventions, ideas &amp; minds, 753 BC to AD 476</title>
+  <meta name="description" content="A timeline of the inventions, ideas and institutions of Rome — concrete, the aqueduct, Roman law, the Julian calendar — and the great thinkers who devised them, from the Kingdom through the Republic to the fall of the West in AD 476. Cut into travertine, built on Wikidata and Wikipedia. Speak with an avatar of the minds whose lives are best recorded." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Marcellus&family=Marcellus+SC&display=swap" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    // Set theme before paint to avoid a flash.
+    (function () {
+      try {
+        var saved = localStorage.getItem("ideas-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href=".">
+      <svg class="brand-mark" viewBox="0 0 32 34" aria-hidden="true">
+        <!-- an oil lamp (lucerna) burning in an arched stone niche: the light of an idea -->
+        <path class="bm-niche" d="M4 33 V14 A12 12 0 0 1 28 14 V33" />
+        <path class="bm-flame" d="M16 7 C18 9 18 11 16 12 C14 11 14 9 16 7 Z" />
+        <path class="bm-lamp" d="M9 19 q7 -4 14 0 q1 4 -4 5 l3 3 h-3 l-3 -3 q-6 0 -7 -5 Z" />
+        <rect class="bm-base" x="10" y="29" width="12" height="2" />
+      </svg>
+      <span class="brand-text">Ideas<b>&middot;</b>of<b>&middot;</b>Ancient<b>&middot;</b>Rome</span>
+    </a>
+
+    <div class="register" role="tablist" aria-label="Choose a register">
+      <button class="reg-tab is-on" id="reg-innovations" role="tab" aria-selected="true" data-reg="innovations">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20 L3 9 L12 4 L21 9 L21 20" /><path d="M3 20 H21" /><path d="M7 20 V12 M12 20 V11 M17 20 V12" /></svg>
+        <span>Inventions &amp; Ideas</span>
+      </button>
+      <button class="reg-tab" id="reg-minds" role="tab" aria-selected="false" data-reg="minds">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.5"/><path d="M4.5 21 a7.5 7.5 0 0 1 15 0"/></svg>
+        <span>The Minds</span>
+      </button>
+    </div>
+
+    <div class="topbar-right">
+      <label class="search" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+        <input type="search" id="search" placeholder="Search…" autocomplete="off" spellcheck="false" />
+      </label>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light or dark">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><g stroke-linecap="round"><line x1="12" y1="2.5" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="21.5"/><line x1="2.5" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="21.5" y2="12"/><line x1="5.2" y1="5.2" x2="7" y2="7"/><line x1="17" y1="17" x2="18.8" y2="18.8"/><line x1="5.2" y1="18.8" x2="7" y2="17"/><line x1="17" y1="7" x2="18.8" y2="5.2"/></g></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5 A8.5 8.5 0 0 1 9.5 4 A8.5 8.5 0 1 0 20 14.5 Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Timeline frieze: 753 BC -> AD 476, period bands at true proportion -->
+  <div class="ribbon" id="ribbon" aria-label="Timeline of Rome">
+    <div class="ribbon-track" id="ribbon-track"></div>
+  </div>
+
+  <aside class="margin" id="margin">
+    <section class="m-section">
+      <h2 class="m-title" id="m-title">The Roman Mind</h2>
+      <p class="m-lede" id="m-lede">Loading the record…</p>
+    </section>
+
+    <hr class="m-rule" />
+
+    <section class="m-section">
+      <div class="m-section-head">
+        <h3 class="m-subtitle" id="facet-title">Domains</h3>
+        <button class="link-btn" id="facet-all">show all</button>
+      </div>
+      <div class="facet-list" id="facet-list"></div>
+    </section>
+
+    <hr class="m-rule" />
+
+    <section class="m-section">
+      <div class="m-section-head"><h3 class="m-subtitle" id="jump-title">Jump to</h3></div>
+      <nav class="jump-list" id="jump-list" aria-label="Jump to a section"></nav>
+    </section>
+
+    <hr class="m-rule" />
+
+    <section class="m-section m-hint">
+      <p class="legend-row" id="legend-speak">
+        <span class="legend-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg></span>
+        <span>On <strong>The Minds</strong>, this mark names a thinker whose life is recorded fully enough to host a <strong>speaking avatar</strong>.</span>
+      </p>
+      <p class="m-fineprint">Discovered from <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a>, told by <a href="https://www.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a>. Sibling to <a href="https://rulers.ofancientrome.org" target="_blank" rel="noopener">rulers.ofancientrome.org</a>.</p>
+    </section>
+  </aside>
+
+  <main class="stage" id="stage">
+    <div class="roster" id="roster" aria-live="polite"></div>
+  </main>
+
+  <!-- Detail drawer (stele) -->
+  <section class="detail" id="detail" aria-hidden="true" role="dialog" aria-modal="false" aria-label="Detail">
+    <button class="detail-close" id="detail-close" aria-label="Close">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3 L13 13 M13 3 L3 13"/></svg>
+    </button>
+    <div class="detail-body" id="detail-body"></div>
+  </section>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <footer class="footer">
+    <span>Made with <span class="heart">&lt;3</span> in Bologna by <a href="https://www.openhistorymap.org" target="_blank" rel="noopener">www.openhistorymap.org</a></span>
+    <span class="footer-sep">·</span>
+    <span>text &amp; images © <a href="https://www.wikipedia.org" target="_blank" rel="noopener">Wikipedia</a> / <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> · facts <a href="https://www.wikidata.org" target="_blank" rel="noopener">Wikidata</a></span>
+    <span class="footer-sep">·</span>
+    <a href="https://github.com/openhistorymap/ideas.ofancientrome.org" target="_blank" rel="noopener">source</a>
+  </footer>
+
+  <script src="chat.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

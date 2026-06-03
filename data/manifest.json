@@ -1,0 +1,95 @@
+{
+  "generated_at": "2026-06-02T19:38:25+00:00",
+  "title": "Ideas of Ancient Rome",
+  "totals": {
+    "innovations": 128,
+    "minds": 150,
+    "with_image": 252,
+    "with_extract": 278,
+    "chat_ready": 95,
+    "linked_pairs": 40
+  },
+  "domains": {
+    "letters": 80,
+    "engineering": 18,
+    "military": 11,
+    "daily": 11,
+    "law": 7,
+    "science": 1
+  },
+  "fields": {
+    "history": 29,
+    "letters": 51,
+    "philosophy": 45,
+    "law": 8,
+    "natural": 2,
+    "mathematics": 4,
+    "medicine": 7,
+    "engineering": 4
+  },
+  "periods": {
+    "innovations": {
+      "unknown": 93,
+      "republic": 13,
+      "empire": 22
+    },
+    "minds": {
+      "republic": 35,
+      "empire": 115
+    }
+  },
+  "bounds": {
+    "min_year": -443,
+    "max_year": 500
+  },
+  "handoff": {
+    "year": 476,
+    "site": "ideas.ofthepast.org",
+    "url": "https://ideas.ofthepast.org",
+    "label": "The ideas of the past",
+    "note": "When Rome falls in 476, invention does not stop — the same system, carried forward through the ideas of the centuries that follow."
+  },
+  "sources": {
+    "wikidata": {
+      "status": "ok",
+      "matched": 278,
+      "total": 278,
+      "no_match": [],
+      "referenced_labels": 752,
+      "elapsed_seconds": 58.9
+    },
+    "wikipedia": {
+      "status": "ok",
+      "extracts": 278,
+      "total": 278,
+      "chat_ready": 95,
+      "no_match": [],
+      "elapsed_seconds": 19.0
+    },
+    "links": {
+      "status": "ok",
+      "linked_innovations": 40,
+      "linked_minds": 20,
+      "edges": 40,
+      "domains": {
+        "letters": 80,
+        "engineering": 18,
+        "military": 11,
+        "daily": 11,
+        "law": 7,
+        "science": 1
+      },
+      "mind_fields": {
+        "history": 29,
+        "letters": 51,
+        "philosophy": 45,
+        "law": 8,
+        "natural": 2,
+        "mathematics": 4,
+        "medicine": 7,
+        "engineering": 4
+      },
+      "elapsed_seconds": 0.0
+    }
+  }
+}
